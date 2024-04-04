@@ -1,4 +1,4 @@
-Welcome to the ESP32-Portapack wiki!
+Welcome to the **ESP32-Portapack** wiki!
 
 This project is a HW Addon module for Portapack. If you don't know what PortaPack is, you can check it [here](https://github.com/portapack-mayhem/mayhem-firmware).
 
