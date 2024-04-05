@@ -1,0 +1,23 @@
+# Method #1
+You'll need [Flash Download Tools](https://www.espressif.com/en/support/download/other-tools) from Espressif. Download it, and extract all files.
+
+Start the app, and select ChipType: ESP32-S3 and Workmode: Develop, and LoadMode: Uart
+
+Browse the files shown in the image, and fill in the values. All values and check boxes must match!
+
+![esptools config](https://github.com/htotoo/ESP32-Portapack/raw/main/ScreenShots/flash.png?raw=true)
+
+Now select Serial port, and hit the START button. 
+
+It'll flash the firmware.
+
+# Method #2
+You'll need the [EspTool](https://github.com/espressif/esptool)flasher from Espressif. It is a python based tool, so Python is needed too.
+
+Change the COM5 and the file paths in the following command, and start.
+
+`esptool.py -p COM5 -b 460800 --before default_reset --after hard_reset --chip esp32s3 write_flash --flash_mode dio --flash_freq 80m --flash_size detect 0x0 bootloader.bin 0x10000 ESP32PP.bin 0x8000 partition-table.bin 0xd000 ota_data_initial.bin`
+
+# Method #3
+
+If you compiled the code yourself with ESP-IDF use the IDE's built in flasher.
