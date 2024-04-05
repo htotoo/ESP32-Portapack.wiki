@@ -4,7 +4,8 @@ _The PINs in ESP can be changed if you compile the firmware yourself._
 
 # TLDR:
 * ESP Serial RX (for GPS) PIN 6
-* I2C SCL -> ESP PIN 4    i2C SDA -> ESP PIN 5
+* I2C SCL -> ESP PIN 4  
+* I2C SDA -> ESP PIN 5
 
 ## Serial GPS module
 
