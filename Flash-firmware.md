@@ -21,3 +21,11 @@ Change the COM5 and the file paths in the following command, and start.
 # Method #3
 
 If you compiled the code yourself with ESP-IDF use the IDE's built in flasher.
+
+# Method #4
+
+If you got an already flashed module, just start it, connect to it's Web interface, and in the settings menu select OTA.
+
+In the OTA page select the "ESP32PP.bin", and hit Upload.
+
+The device will upload and flash the new version. It'll reboot after flashing.
