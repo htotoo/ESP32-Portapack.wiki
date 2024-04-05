@@ -38,7 +38,7 @@ _This device and it's firmware is under development, so features can change ofte
 
 * Check the [supported modules](https://github.com/htotoo/ESP32-Portapack/wiki/Supported-modules) and get what you need
 * [Build your module](https://github.com/htotoo/ESP32-Portapack/wiki/Build-your-module)
-* -optional- [Compile your firmware](https://github.com/htotoo/ESP32-Portapack/wiki/How-to-compile) (there are precompiled firmwares to download in the [Releases page](https://github.com/htotoo/ESP32-Portapack/releases))
+* -optional- [Compile your firmware](https://github.com/htotoo/ESP32-Portapack/wiki/How-to-compile) (precompiled firmware to download in the [Releases page](https://github.com/htotoo/ESP32-Portapack/releases))
 * [Flash your device](https://github.com/htotoo/ESP32-Portapack/wiki/Flash-firmware)
 * [First start setup](https://github.com/htotoo/ESP32-Portapack/wiki/First-start)
 * Enjoy
