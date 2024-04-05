@@ -38,7 +38,7 @@ These sensors are not yet utilized in PP (can check them with EXT SENSOR TEST AP
 
 * Check what devices are currently supported
 * Build your own module
-* -optional- Compile your firmware (there are precompiled firmwares to download in the Releases page)
+* -optional- [Compile your firmware](https://github.com/htotoo/ESP32-Portapack/wiki/How-to-compile) (there are precompiled firmwares to download in the [Releases page](https://github.com/htotoo/ESP32-Portapack/releases))
 * Flash your device
-* First boot settings
+* [First start setup](https://github.com/htotoo/ESP32-Portapack/wiki/First-start)
 * Enjoy
