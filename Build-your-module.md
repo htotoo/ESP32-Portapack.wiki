@@ -17,3 +17,9 @@ Line the GND to the module's GND, and 3.3V or 5V according to your module to the
 Wire the module's SCL pin to ESP PIN 4, and SDA pin to ESP PIN 5.
 
 With I2C devices you must use the same SCL, SDA pins for all devices you want to connect.
+
+
+
+### Example of a built module
+
+![](https://github.com/htotoo/ESP32-Portapack/blob/main/ScreenShots/esp32pp_example_assembly.png?raw=true)
