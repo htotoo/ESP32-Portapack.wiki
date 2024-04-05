@@ -8,7 +8,7 @@ If you connected to the Wifi AP of ESP, it won't try to connect to this network!
  
 **Misc:**
   **RGB Brightness:** if you use the suggested module, that has an RGB let. With this option, you can set it's brightness from 0-100%. The led is a feedback about the status of the PP connection, Wifi connection, and GPS module.
-  **Mag declination angle:** Earth's magnetic field is strange. It's magnetic north is not the same at the true north. With this option, you can set the declination for your location. You can obtain this info from https://www.magnetic-declination.com/ site.
+  **Mag declination angle:** Earth's magnetic field is strange. It's magnetic north is not the same at the true north. With this option, you can set the declination for your location. You can obtain this info from https://www.ngdc.noaa.gov/geomag/calculators/magcalc.shtml site.
 
 If you changed Wifi settings, please restart ESP after saving it.
 
