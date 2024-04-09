@@ -50,4 +50,4 @@ The compass modules are under testing! Can't really recommend what to buy, since
 Because the compass modules are not so precise when tilted or rolled an additional accelerometer can help with this.
 **ADXL345** is the accelerometer that is supported and the calculations includes it's data too. https://s.click.aliexpress.com/e/_DFv3Ttr
 
-**MPU925X** is a module that integrates both compass and accelerometer is being tested, not 100% it'll be included. https://s.click.aliexpress.com/e/_DejcCXX  This module has a **BMP280** too! 
+**MPU925X** is a module that integrates both compass and accelerometer is integrated, but can't test it, since I got only a clone, that's compass is not working.
