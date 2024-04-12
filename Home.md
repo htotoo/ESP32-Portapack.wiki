@@ -42,3 +42,8 @@ _This device and it's firmware is under development, so features can change ofte
 * [Flash your device](https://github.com/htotoo/ESP32-Portapack/wiki/Flash-firmware)
 * [First start setup](https://github.com/htotoo/ESP32-Portapack/wiki/First-start)
 * Enjoy
+
+
+# How it works
+
+PP recognized as USB serial device while in PP mode. So ESP32S3 communicates with it over it's OTG port, and sends [serial commands](https://github.com/portapack-mayhem/mayhem-firmware/wiki/usb-serial-console) to it.
