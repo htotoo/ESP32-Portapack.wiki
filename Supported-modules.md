@@ -12,7 +12,8 @@ Since the project is based on ESP's OTG function, only OTG compatible ESP-s coul
 _You can compile it to S2 for yourself, but that needs some adjustments, and in the long term it may not fit into the flash. (you should disable OTG function, ... AND NO SUPPORT FOR THAT)._
 
 So it is better to simply **use the ESP32-S3** .
-There are bunch of them, most may work. The flash size should be at least 16Mb.
+There are bunch of them, most may work.
+** The flash size should be at least 16Mb.**
 
 For convenient usage I suggest to buy the one with 2 USB ports. One if for OTG, and one for flashing. It won't need special bootloader. The compiled binaries are for this kind of board.
 https://s.click.aliexpress.com/e/_DeaSKvJ  (SELECT THE S3 option, not the default C3 one!)
