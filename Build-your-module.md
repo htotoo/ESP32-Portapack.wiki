@@ -24,3 +24,14 @@ With I2C devices you must use the same SCL, SDA pins for all devices you want to
 ### Example of a built module
 
 ![](https://github.com/htotoo/ESP32-Portapack/blob/main/ScreenShots/esp32pp_example_assembly.png?raw=true)
+
+## To connect with PP H4
+
+Get power for the ESP from anywhere ( I don't recommend using PP 3.3V out, only with a DCDC !)
+Wire the H4's GND to ESP's GND.
+I2C SCL from H4 goes to GPIO 10 on ESP.
+I2C SDA from H4 goes to GPIO 11 on ESP.
+That's all. Using nightly build after 2024.01.20 will detect the module, and get GPS, Environment, Light, Orientation data from the ESP (depends on the sensors you got wired)
+
+Don't use USB + I2C at the same time, it won't help in anything, the PP will receive the same data but duplicated.
+
