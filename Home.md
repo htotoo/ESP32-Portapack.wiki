@@ -47,3 +47,6 @@ _This device and it's firmware is under development, so features can change ofte
 # How it works
 
 PP recognized as USB serial device while in PP mode. So ESP32S3 communicates with it over it's OTG port, and sends [serial commands](https://github.com/portapack-mayhem/mayhem-firmware/wiki/usb-serial-console) to it.
+
+# H4 support.
+The v0.10 now supports H4 external port too! Check the "How to build" page for details.
