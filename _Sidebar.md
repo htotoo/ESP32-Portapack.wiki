@@ -14,9 +14,7 @@
 
 [How to compile](https://github.com/htotoo/ESP32-Portapack/wiki/How-to-compile)
 
-
 ***
-
 
 [I2C apps for H4](https://github.com/htotoo/ESP32-Portapack/wiki/I2C-apps-for-H4)
 
