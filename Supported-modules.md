@@ -14,13 +14,14 @@ _You can compile it to S2 for yourself, but that needs some adjustments, and in 
 So it is better to simply **use the ESP32-S3** .
 There are bunch of them, most may work.
 
-### The flash size should be at least 16Mb.
+### The flash size should be at least 8Mb. But if you didn't bought a module, go for a 16Mb one! (as the project grows, it may be needed)
 
 For convenient usage I suggest to buy the one with 2 USB ports. One if for OTG, and one for flashing. It won't need special bootloader. The compiled binaries are for this kind of board.
 https://s.click.aliexpress.com/e/_DeaSKvJ  (SELECT THE S3 option, not the default C3 one!)
 
 
-## USB cable to PP
+## USB cable to PP H2
+
 This one can be tricky. PP provides energy to ESP so you can use the simple method:
 
 Get one USB-C OTG cable https://s.click.aliexpress.com/e/_Dnmwhhf plug into ESP, and to the cable just plug a plain micro USB cable.
@@ -29,9 +30,13 @@ Or get an USB-C to USB-mini cable, like this one: https://s.click.aliexpress.com
 
 There is a method to charge the PP and power the ESP too. You'll need a solution that shares the power with all 3 ports, and shared the data only with the PP and ESP part. It's a kind of DIY cable, but can be good on the field with a power bank. If you find a stock solution, report it in Issues menu, and I'll link it here.
 
+## H4 connection
+For H4, you'll need to supply separate power to both modules, or wire them together by a charging only cable.
+
+Of course you'll need I2C wires.
 
 ## GPS
-Any GPS module with UART interface and NMEA protocol should work. For example the NEO 7M: https://s.click.aliexpress.com/e/_DkDZHaV . Select NEO 7M or 8M for much better precision, 6M is GPS only (less precise, and slower to get a fix).
+Any GPS module with UART interface and NMEA protocol should work. For example the NEO 7M: https://s.click.aliexpress.com/e/_DkDZHaV . Select NEO 7M or 8M for much better precision, 6M is GPS only (less precise, and slower to get a fix). The NEO 8 is even better: https://s.click.aliexpress.com/e/_DnoNRVT
 
 
 ## Temperature + humidity ( + pressure)
