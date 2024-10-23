@@ -16,3 +16,5 @@ The ESP will download TLE (satellite database) from internet on every startup if
 The ESP can update it's time from GPS or over the internet. **But it is necessary to get correct results**.
 
 The app will also show "DBT" field, that means what it the selected satellite's last TLD data. Should be within 1-2 days. If not, let ESP reach the internet.
+
+![](https://github.com/htotoo/ESP32-Portapack/blob/main/ScreenShots/sattrack.png?raw=true)
