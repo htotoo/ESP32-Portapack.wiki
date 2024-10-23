@@ -4,7 +4,7 @@
 
 [Supported modules](https://github.com/htotoo/ESP32-Portapack/wiki/Supported-modules)
 
-[Build your module](https://github.com/htotoo/ESP32-Portapack/wiki/Flash-firmware)
+[Flash firmware](https://github.com/htotoo/ESP32-Portapack/wiki/Flash-firmware)
 
 [First start](https://github.com/htotoo/ESP32-Portapack/wiki/First-start)
 
