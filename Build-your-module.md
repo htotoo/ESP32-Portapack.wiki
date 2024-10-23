@@ -1,5 +1,8 @@
 If you selected the components what you will use, it's time to assemble.
+
 _The PINs in ESP can be changed if you compile the firmware yourself._
+
+The ESP32S3 needs to have at least 8MB flash!
 
 
 # TLDR:
