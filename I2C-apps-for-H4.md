@@ -2,7 +2,7 @@ If you connect your module via I2C to the H4 edition of Portapack, you'll get ne
 
 There is a list in the Debug / Ext Module app, what apps the module provides.
 
-You'll need to use at least the 2024-10-22 nightly build to use this function.
+You'll need to use at least the 2024-10-22 nightly build to use this function on your H4.
 
 
 ## SatTrack
