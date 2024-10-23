@@ -6,7 +6,7 @@ With this module you can add features to your PP, like GPS positioning.
 For full feature list, check the sidebar menu.
 
 
-**For H4 it will give more features, if you connect to it via I2C interface. The reason is it has more communication possibilities.**
+### **For H4 it will give more features, if you connect to it via I2C interface. The reason is it has more communication possibilities.**
 
 
 If you want to contribute, you can fork this repo, and open pull requests. If you are not a programmer, you can share your ideas / suggestions in the Issues menu.
