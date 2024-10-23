@@ -29,3 +29,5 @@ If you got an already flashed module, just start it, connect to it's Web interfa
 In the OTA page select the "ESP32PP.bin", and hit Upload.
 
 The device will upload and flash the new version. It'll reboot after flashing.
+
+If this method gives you an error (sometimes can!) then use any other flashing method. Since the module is in early development, the partition schema can change, and then things can go wrong.
