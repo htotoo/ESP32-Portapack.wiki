@@ -4,6 +4,8 @@ _The PINs in ESP can be changed if you compile the firmware yourself._
 
 The ESP32S3 needs to have at least 8MB flash!
 
+Select modules from [Supported modules page](https://github.com/htotoo/ESP32-Portapack/wiki/Supported-modules)
+
 
 # TLDR:
 * ESP Serial RX (for GPS) PIN 6
