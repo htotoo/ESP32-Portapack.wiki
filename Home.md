@@ -5,6 +5,10 @@ This project is a HW Addon module for Portapack. If you don't know what PortaPac
 With this module you can add features to your PP, like GPS positioning.
 For full feature list, check the sidebar menu.
 
+
+**For H4 it will give more features, if you connect to it via I2C interface. The reason is it has more communication possibilities.**
+
+
 If you want to contribute, you can fork this repo, and open pull requests. If you are not a programmer, you can share your ideas / suggestions in the Issues menu.
 
 ## Features
@@ -34,6 +38,13 @@ _This device and it's firmware is under development, so features can change ofte
   - In the future light sensor could set the brightness of the PP, or if it detects it is in a pocket (0 LUX) turn off the screen. (No support on PP side yet).
 
 
+## Standalone apps
+If you connect this module to H4 via I2c, the module sends the following apps:
+
+- Utilities / SatTrack. With this, you can select one satellite, and check it's Elevation / Azimuth. For this, ESP needs internet connection, to sync the time, and download the latest TLE data.
+More coming. Suggest in Issues if you get any ides.
+
+
 # How to start
 
 * Check the [supported modules](https://github.com/htotoo/ESP32-Portapack/wiki/Supported-modules) and get what you need
@@ -49,4 +60,4 @@ _This device and it's firmware is under development, so features can change ofte
 PP recognized as USB serial device while in PP mode. So ESP32S3 communicates with it over it's OTG port, and sends [serial commands](https://github.com/portapack-mayhem/mayhem-firmware/wiki/usb-serial-console) to it.
 
 # H4 support.
-The v0.10 now supports H4 external port too! Check the "How to build" page for details.
+The v0.10 now supports H4 I2C port too! Check the "How to build" page for details.
