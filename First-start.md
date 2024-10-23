@@ -9,4 +9,6 @@ You can go to the gear icon in the top right corner of the webpage, and change t
 
 The module can connect to your Wifi router, there you can set up the SSID and password too.
 
+**And you should connect to it, so it'll have internet connection. From that it'll update it's time, and download data for functioning better (like Satellite TLE)**
+
 For basic usage of the webpage, go to Web management wiki page.
