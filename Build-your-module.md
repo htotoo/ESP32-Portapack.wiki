@@ -8,7 +8,7 @@ Select modules from [Supported modules page](https://github.com/htotoo/ESP32-Por
 
 
 # TLDR:
-* ESP Serial RX (for GPS) PIN 6
+* ESP Serial RX (for GPS TX pin) PIN 6
 * I2C SCL -> ESP PIN 4  
 * I2C SDA -> ESP PIN 5
 
