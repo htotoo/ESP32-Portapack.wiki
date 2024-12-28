@@ -61,3 +61,6 @@ PP recognized as USB serial device while in PP mode. So ESP32S3 communicates wit
 
 # H4 support.
 The v0.10 now supports H4 I2C port too! Check the "How to build" page for details.
+
+# Known issues
+Won't play well with Firefox. Try using Chrome!
