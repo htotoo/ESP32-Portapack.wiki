@@ -2,7 +2,7 @@ If you selected the components what you will use, it's time to assemble.
 
 _The PINs in ESP can be changed if you compile the firmware yourself._
 
-The ESP32S3 needs to have at least 8MB flash!
+The ESP32S3 needs to have at least 8MB flash, but 16MB is recommended!
 
 Select modules from [Supported modules page](https://github.com/htotoo/ESP32-Portapack/wiki/Supported-modules)
 
@@ -19,7 +19,7 @@ For H4 I2C: (this is the preferred method!)
 
 Don't use USB + I2C at the same time, it won't help in anything, the PP will receive the same data but duplicated.
 
-
+Some board have a USB-OTG solderbridge on their downside which needs to be closed in order to work. (For H2 and USB OTG)
 
 ## Serial GPS module
 
