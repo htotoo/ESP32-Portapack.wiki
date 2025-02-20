@@ -1,5 +1,5 @@
 NOW, you don't need to build your module, you can use the MKD HW too! Check it here: https://github.com/portapack-mayhem/mayhem-mdk
-The wiring for MDK is different, you can check it here.
+The wiring for MDK is different, you can check it [here](https://github.com/htotoo/ESP32-Portapack/wiki/MDK-pin-configuration).
 
 # Now, the ESP32PP's HW layout:
 
