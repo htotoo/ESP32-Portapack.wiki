@@ -1,3 +1,8 @@
+NOW, you don't need to build your module, you can use the MKD HW too! Check it here: https://github.com/portapack-mayhem/mayhem-mdk
+The wiring for MDK is different, you can check it here.
+
+Now, the ESP32PP's HW layout:
+
 If you selected the components what you will use, it's time to assemble.
 
 _The PINs in ESP can be changed if you compile the firmware yourself._
