@@ -17,7 +17,7 @@ Select modules from [Supported modules page](https://github.com/htotoo/ESP32-Por
 * I2C SCL -> ESP PIN 4  
 * I2C SDA -> ESP PIN 5
 
-For H4 I2C: (this is the preferred method!)
+For I2C connection: (this is the preferred method!)
 * GND -> GND
 * SCL from H4 goes -> GPIO 10 on ESP
 * SDA from H4 goes -> GPIO 11 on ESP
