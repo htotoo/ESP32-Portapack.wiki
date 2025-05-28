@@ -7,6 +7,8 @@ For full feature list, check the sidebar menu.
 
 
 ### **For H4 it will give more features, if you connect to it via I2C interface. The reason is it has more communication possibilities.**
+You can mod your H2 to have i2C interface too, so this stands for it too.
+
 
 
 If you want to contribute, you can fork this repo, and open pull requests. If you are not a programmer, you can share your ideas / suggestions in the Issues menu.
@@ -39,7 +41,7 @@ _This device and it's firmware is under development, so features can change ofte
 
 
 ## Standalone apps
-If you connect this module to H4 via I2c, the module sends the following apps:
+If you connect this module via I2c, the module sends the following apps:
 
 - Utilities / SatTrack. With this, you can select one satellite, and check it's Elevation / Azimuth. For this, ESP needs internet connection, to sync the time, and download the latest TLE data.
 More coming. Suggest in Issues if you get any ides.
@@ -53,6 +55,8 @@ More coming. Suggest in Issues if you get any ides.
 * [Flash your device](https://github.com/htotoo/ESP32-Portapack/wiki/Flash-firmware)
 * [First start setup](https://github.com/htotoo/ESP32-Portapack/wiki/First-start)
 * Enjoy
+
+* For H2 I2C mod see this page: [H2M I2C Mod](https://github.com/htotoo/ESP32-Portapack/wiki/I2C-Interface-in-H2-M)
 
 
 # How it works
