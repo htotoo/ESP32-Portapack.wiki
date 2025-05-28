@@ -18,3 +18,4 @@
 
 [I2C apps for H4](https://github.com/htotoo/ESP32-Portapack/wiki/I2C-apps-for-H4)
 
+[H2M I2C Mod](https://github.com/htotoo/ESP32-Portapack/wiki/I2C-Interface-in-H2-M)
