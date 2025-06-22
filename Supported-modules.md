@@ -58,3 +58,9 @@ Because the compass modules are not so precise when tilted or rolled an addition
 **ADXL345** is the accelerometer that is supported and the calculations includes it's data too. https://s.click.aliexpress.com/e/_DFv3Ttr
 
 **MPU925X** is a module that integrates both compass and accelerometer is integrated, but can't test it, since I got only a clone, that's compass is not working.
+
+
+## Display
+For displaying info about the ESP, there is a display support.
+Currently the **TFT SSD1306 I2C (128*64)** is supported. https://s.click.aliexpress.com/e/_oofUKCo
+
