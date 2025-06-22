@@ -62,5 +62,5 @@ Because the compass modules are not so precise when tilted or rolled an addition
 
 ## Display
 For displaying info about the ESP, there is a display support.
-Currently the **TFT SSD1306 I2C (128*64)** is supported. https://s.click.aliexpress.com/e/_oofUKCo
+Currently the **OLED SSD1306 I2C (128*64)** is supported. https://s.click.aliexpress.com/e/_oofUKCo
 
