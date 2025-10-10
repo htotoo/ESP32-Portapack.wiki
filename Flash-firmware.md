@@ -1,7 +1,11 @@
-## Download the most recent version from the [releases page](https://github.com/htotoo/ESP32-Portapack/tags)
+For now, you must choose what board you have. And use the firmware for that board. (The ESPP32PP pinout DIY board, or the MDK board)
 
 # Method #1
 You can flash the FW with the new [Web Flasher](https://esp32pp.creativo.hu/). That will erase all data + config from it! But it is the easiest. Just use a WebSerial compatible browser (like Chrome), and allow access to serial port.
+
+
+## For other methods download the most recent version from the [releases page](https://github.com/htotoo/ESP32-Portapack/tags)
+
 
 # Method #2
 You'll need [Flash Download Tools](https://www.espressif.com/en/support/download/other-tools) from Espressif. Download it, and extract all files.
