@@ -6,7 +6,7 @@ With this module you can add features to your PP, like GPS positioning.
 For full feature list, check the sidebar menu.
 
 
-### **For H4 it will give more features, if you connect to it via I2C interface. The reason is it has more communication possibilities.**
+### **For H4 / PortaRF it will give more features, if you connect to it via I2C interface. The reason is it has more communication possibilities.**
 You can mod your H2 to have i2C interface too, so this stands for it too.
 
 
@@ -64,7 +64,7 @@ More coming. Suggest in Issues if you get any ides.
 PP recognized as USB serial device while in PP mode. So ESP32S3 communicates with it over it's OTG port, and sends [serial commands](https://github.com/portapack-mayhem/mayhem-firmware/wiki/usb-serial-console) to it.
 
 # H4 support.
-The v0.10 now supports H4 I2C port too! Check the "How to build" page for details.
+The v0.10 now supports H4 / PortaRF I2C port too! Check the "How to build" page for details.
 
 # Known issues
 Won't play well with Firefox. Try using Chrome!
