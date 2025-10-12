@@ -1,4 +1,4 @@
-If you connect your module via I2C to the H4 edition of Portapack, you'll get new apps in the menu.
+If you connect your module via I2C, you'll get new apps in the menu.
 
 There is a list in the Debug / Ext Module app, what apps the module provides.
 
@@ -23,7 +23,14 @@ The app will also show "DBT" field, that means what it the selected satellite's 
 
 
 
-## DigitalRain
-This is in UTILITIES / DigitalRain
+## TIR
+This is in TX/ TIR
 
-This is just a plain "Matrix" style screensaver.
+Experimental IR rx / tx
+
+
+## Wifi settings
+This is in Settings / Wifi settings
+
+To control your ESP32PP's Wifi. (set AP mode + Sta mode ssid + pass)
+
