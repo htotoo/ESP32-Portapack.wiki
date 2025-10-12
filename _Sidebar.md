@@ -16,7 +16,7 @@
 
 ***
 
-[Apps over I2C](https://github.com/htotoo/ESP32-Portapack/wiki/I2C-apps-for-H4)
+[Apps over I2C](https://github.com/htotoo/ESP32-Portapack/wiki/Apps-over-I2C)
 
 [On system apps](https://github.com/htotoo/ESP32-Portapack/wiki/On-system-apps)
 
