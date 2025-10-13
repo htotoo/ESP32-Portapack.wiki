@@ -8,27 +8,16 @@ Tried to select the most common ones, but you always can suggest a new one in th
 
 ## ESP32-S3
 
-Since the project is based on ESP's OTG function, only OTG compatible ESP-s could work. But the compiled firmware is for ESP32-S3! 
-_You can compile it to S2 for yourself, but that needs some adjustments, and in the long term it may not fit into the flash. (you should disable OTG function, ... AND NO SUPPORT FOR THAT)._
+The compiled firmware is for ESP32-S3! 
+_You can compile it to S2 for yourself, but that needs some adjustments, and in the long term it may not fit into the flash._
 
 So it is better to simply **use the ESP32-S3** .
 There are bunch of them, most may work.
 
-### The flash size should be at least 8Mb. But if you didn't bought a module, go for a 16Mb one! (as the project grows, it may be needed)
+### The flash size should be at least 16Mb. 
 
-For convenient usage I suggest to buy the one with 2 USB ports. One if for OTG, and one for flashing. It won't need special bootloader. The compiled binaries are for this kind of board.
 https://s.click.aliexpress.com/e/_DeaSKvJ  (SELECT THE S3 option, not the default C3 one!)
 
-
-## USB cable to PP H2
-
-This one can be tricky. PP provides energy to ESP so you can use the simple method:
-
-Get one USB-C OTG cable https://s.click.aliexpress.com/e/_Dnmwhhf plug into ESP, and to the cable just plug a plain micro USB cable.
-Or get an USB-C to USB-mini cable, like this one: https://s.click.aliexpress.com/e/_DefkS3J
-
-
-There is a method to charge the PP and power the ESP too. You'll need a solution that shares the power with all 3 ports, and shared the data only with the PP and ESP part. It's a kind of DIY cable, but can be good on the field with a power bank. If you find a stock solution, report it in Issues menu, and I'll link it here.
 
 ## H4 connection
 For H4, you'll need to supply separate power to both modules, or wire them together by a charging only cable.
