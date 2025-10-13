@@ -17,7 +17,7 @@ Select modules from [Supported modules page](https://github.com/htotoo/ESP32-Por
 * I2C SCL -> ESP PIN 4  
 * I2C SDA -> ESP PIN 5
 
-For I2C connection: (this is the preferred method!)
+For I2C connection:
 * GND -> GND
 * SCL from H4 goes -> GPIO 10 on ESP
 * SDA from H4 goes -> GPIO 11 on ESP
@@ -26,9 +26,6 @@ IR functions (not yet working 100%):
 * IR rx pin on ESP: GPIO 12
 * IR tx pin on ESP: GPIO 13 (shuld use a pre made board or some transistors + resistors to get the right power)
 
-Don't use USB + I2C at the same time, it won't help in anything, the PP will receive the same data but duplicated.
-
-Some board have a USB-OTG solderbridge on their downside which needs to be closed in order to work. (For H2 and USB OTG)
 
 ## Serial GPS module
 
