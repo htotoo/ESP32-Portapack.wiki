@@ -1,11 +1,5 @@
 After you assembled and flashed your module, you plug it into the PortaPack.
 
-## H2
-For this, you can use a simple USB-mini to USB-C cable, or you can use an USB-C OTG cable, plug that into ESP's OTG port, and plug in the PP with a simple USB mini cable.
-If you turn on PP it'll power up ESP too. After a fast self check, you'll see a new Wifi AP named "ESP32PP". Password is: "12345678"
-You can connect to it with your mobile or computer. 
-
-## H4 / PortaRF
 Connect it via I2C to the device, and give both modules power. A powerbank with 2 output can do the job in the field.
 
 ## After powering up
