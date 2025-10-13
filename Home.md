@@ -6,7 +6,7 @@ With this module you can add features to your PP, like GPS positioning.
 For full feature list, check the sidebar menu.
 
 
-### **For H4 / PortaRF it will give more features, if you connect to it via I2C interface. The reason is it has more communication possibilities.**
+### **For H4 / PortaRF it will give more features. The reason is it has more communication possibilities.**
 You can mod your H2 to have i2C interface too, so this stands for it too.
 
 
@@ -41,10 +41,7 @@ _This device and it's firmware is under development, so features can change ofte
 
 
 ## Standalone apps
-If you connect this module via I2c, the module sends the following apps:
-
-- Utilities / SatTrack. With this, you can select one satellite, and check it's Elevation / Azimuth. For this, ESP needs internet connection, to sync the time, and download the latest TLE data.
-More coming. Suggest in Issues if you get any ides.
+The module sends extra apps.
 
 
 # How to start
@@ -58,13 +55,6 @@ More coming. Suggest in Issues if you get any ides.
 
 * For H2 I2C mod see this page: [H2M I2C Mod](https://github.com/htotoo/ESP32-Portapack/wiki/I2C-Interface-in-H2-M)
 
-
-# How it works
-
-PP recognized as USB serial device while in PP mode. So ESP32S3 communicates with it over it's OTG port, and sends [serial commands](https://github.com/portapack-mayhem/mayhem-firmware/wiki/usb-serial-console) to it.
-
-# H4 support.
-The v0.10 now supports H4 / PortaRF I2C port too! Check the "How to build" page for details.
 
 # Known issues
 Won't play well with Firefox. Try using Chrome!
