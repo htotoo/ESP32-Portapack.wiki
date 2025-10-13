@@ -1,8 +1,8 @@
 After opening the Web page of the ESP32PP you'll be able to do some basic functions with your PortaPack.
 
 You can check the connection between your Web browser and ESP32PP and the connection between ESP32PP and PP. If you see "WS Connecting..." then the Wifi may be disconnected, and your web browser is trying to connect to the ESP.
-If you see "PP not connected to ESP", then ESP can't communicate with your PortaPAck. Check if it is powered up, and connected to the OTG port of your ESP.
-You can also try to restart PortaPAck.
+If you see "PP not connected to ESP", then ESP can't communicate with your PortaPack. Check if it is powered up, and connected to your ESP.
+You can also try to restart PortaPack.
 
 If everything is connected you'll see the screen of your PP. The screen is refreshing on click, or with the control buttons or with the manual refresh button. You can turn this feature off.
 
