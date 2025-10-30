@@ -34,3 +34,7 @@ This is in Settings / Wifi settings
 
 To control your ESP32PP's Wifi. (set AP mode + Sta mode ssid + pass)
 
+## ESP Manager
+This is in Settings / ESP Manager
+
+With this option you can set your ESP into 'Airplane mode', to stop any Wifi / BT radiation. Useful when you want to use the PortaX within the 2.4ghz range.
